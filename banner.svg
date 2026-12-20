@@ -1,0 +1,60 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1280 640"
+     role="img"
+     aria-labelledby="title">
+
+  <title id="title">GOON INFO Community Directory Banner</title>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241535"/>
+      <stop offset=".55" stop-color="#6b21a8"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#e9d5ff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#e9d5ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#background)"/>
+
+  <circle cx="1020" cy="170" r="430" fill="url(#glow)"/>
+
+  <circle cx="1130" cy="430" r="210"
+          fill="none"
+          stroke="#f5f3ff"
+          stroke-opacity=".16"
+          stroke-width="2"/>
+
+  <circle cx="1130" cy="430" r="150"
+          fill="none"
+          stroke="#f5f3ff"
+          stroke-opacity=".12"
+          stroke-width="2"/>
+
+  <path d="M0 520 420 340l250 300H0Z"
+        fill="#141118"
+        fill-opacity=".2"/>
+
+  <text x="88" y="286"
+        fill="#fff"
+        font-family="system-ui, sans-serif"
+        font-size="108"
+        font-weight="800"
+        letter-spacing="3">GOON INFO</text>
+
+  <text x="96" y="360"
+        fill="#f5f3ff"
+        fill-opacity=".82"
+        font-family="system-ui, sans-serif"
+        font-size="30"
+        letter-spacing="5">COMMUNITY DIRECTORY &amp; UPDATES</text>
+
+  <rect x="96" y="404" width="120" height="8"
+        rx="4"
+        fill="#e9d5ff"/>
+
+</svg>
