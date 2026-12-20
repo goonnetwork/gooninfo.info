@@ -1,41 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>GOON INFO — Community Directory & Updates</title>
-  <meta name="description" content="Normal info hub for GOONIVERSE & Goon City">
-  <meta name="theme-color" content="#A855F7">
+  <meta name="description" content="GOON INFO — GOONIVERSE & Goon City Community Directory and Updates.">
+  <meta name="theme-color" content="#141118">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="GOON INFO — Community Directory & Updates">
-  <meta property="og:description" content="Normal info hub for GOONIVERSE & Goon City">
+  <meta property="og:description" content="GOONIVERSE • Goon City • Community Directory & Updates">
   <meta property="og:image" content="./banner.svg">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="GOON INFO — Community Directory & Updates">
-  <meta name="twitter:description" content="Normal info hub for GOONIVERSE & Goon City">
+  <meta name="twitter:title" content="GOON INFO">
+  <meta name="twitter:description" content="Community Directory & Updates">
   <meta name="twitter:image" content="./banner.svg">
 
   <style>
     :root {
       --bg: #141118;
       --card: #1c1724;
-      --border: rgba(168, 85, 247, 0.3);
+      --border: rgba(168, 85, 247, .3);
       --accent: #A855F7;
       --text: #f5f3ff;
       --muted: #b8b0cc;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
       min-height: 100vh;
-      background: radial-gradient(circle at top, rgba(168, 85, 247, 0.14), transparent 55%), var(--bg);
+      background:
+        radial-gradient(circle at top, rgba(168,85,247,.14), transparent 55%),
+        var(--bg);
       color: var(--text);
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       display: grid;
       place-items: center;
       padding: 24px;
     }
+
     .wrap {
       width: 100%;
       max-width: 560px;
@@ -43,14 +54,20 @@
       border: 1px solid var(--border);
       border-radius: 18px;
       overflow: hidden;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 20px 60px rgba(0,0,0,.45);
     }
+
     .banner {
       width: 100%;
       aspect-ratio: 1280 / 640;
       object-fit: cover;
       display: block;
     }
+
+    .body {
+      padding: 24px;
+    }
+
     .profile-photo {
       width: 120px;
       height: 120px;
@@ -59,16 +76,26 @@
       display: block;
       margin-bottom: 16px;
       border: 3px solid var(--card);
-      box-shadow: 0 0 0 2px #A855F7;
+      box-shadow: 0 0 0 2px var(--accent);
     }
-    .body { padding: 24px; }
-    h1 { font-size: 24px; letter-spacing: 0.4px; }
-    .sub { color: var(--muted); font-size: 14px; margin-top: 6px; }
+
+    h1 {
+      font-size: 24px;
+      letter-spacing: .4px;
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
     .links {
       display: grid;
       gap: 12px;
       margin-top: 20px;
     }
+
     a.btn {
       display: flex;
       justify-content: space-between;
@@ -76,45 +103,88 @@
       gap: 12px;
       text-decoration: none;
       color: var(--text);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(168, 85, 247, 0.22);
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(168,85,247,.22);
       padding: 14px 16px;
       border-radius: 12px;
       font-weight: 600;
-      transition: border-color 0.15s ease, transform 0.15s ease;
+      transition: .15s ease;
     }
+
     a.btn:hover {
       border-color: var(--accent);
       transform: translateY(-1px);
     }
+
     a.btn span {
       color: var(--muted);
       font-weight: 400;
       font-size: 13px;
       white-space: nowrap;
     }
+
+    @media(max-width: 420px) {
+      body { padding: 14px; }
+      .body { padding: 20px; }
+      a.btn { font-size: 14px; }
+      a.btn span { font-size: 11px; }
+    }
   </style>
 </head>
+
 <body>
   <main class="wrap">
-    <img class="banner" src="./banner.svg" alt="GOON INFO — Community Directory & Updates">
+
+    <img class="banner"
+         src="./banner.svg"
+         alt="GOON INFO Community Banner">
+
     <div class="body">
-      <img class="profile-photo" src="./profile.svg" alt="GOON INFO profile photo">
+
+      <img class="profile-photo"
+           src="./profile.svg"
+           alt="GOON INFO Profile">
+
       <h1>GOON INFO</h1>
-      <p class="sub">GOONIVERSE • Goon City • 18+ Info & Updates</p>
+
+      <p class="sub">
+        GOONIVERSE • Goon City • 18+ Info & Updates
+      </p>
+
       <div class="links">
-        <a class="btn" href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener">
-          Patreon <span>patreon.com/Gooniversepremium</span>
+
+        <a class="btn"
+           href="https://www.patreon.com/Gooniversepremium"
+           target="_blank"
+           rel="noopener noreferrer">
+          Patreon
+          <span>patreon.com/Gooniversepremium</span>
         </a>
-        <a class="btn" href="https://discord.gg/Us4wAp9ZRS" target="_blank" rel="noopener">
-          GOONIVERSE (18+) <span>discord.gg/Us4wAp9ZRS</span>
+
+        <a class="btn"
+           href="https://discord.gg/Us4wAp9ZRS"
+           target="_blank"
+           rel="noopener noreferrer">
+          GOONIVERSE (18+)
+          <span>discord.gg/Us4wAp9ZRS</span>
         </a>
-        <a class="btn" href="https://discord.gg/VhZTz4NyC3" target="_blank" rel="noopener">
-          Goon City (18+) <span>discord.gg/VhZTz4NyC3</span>
+
+        <a class="btn"
+           href="https://discord.gg/VhZTz4NyC3"
+           target="_blank"
+           rel="noopener noreferrer">
+          Goon City (18+)
+          <span>discord.gg/VhZTz4NyC3</span>
         </a>
-        <a class="btn" href="https://x.com/goonnetcg" target="_blank" rel="noopener">
-          X / Twitter <span>x.com/goonnetcg</span>
+
+        <a class="btn"
+           href="https://x.com/goonnetcg"
+           target="_blank"
+           rel="noopener noreferrer">
+          X / Twitter
+          <span>x.com/goonnetcg</span>
         </a>
+
       </div>
     </div>
   </main>
