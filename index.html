@@ -4,37 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GOON NETWORK — GOONIVERSE &amp; Goon City (18+)</title>
-  <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-          },
+          fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'] },
           colors: {
-            accent: {
-              DEFAULT: '#A855F7',
-              hover: '#9333EA',
-              light: '#C084FC',
-            },
-            obsidian: {
-              950: '#110E15',
-              900: '#141118',
-              850: '#1A1621',
-              800: '#231D2D',
-              700: '#2E263B',
-            }
+            accent: { DEFAULT: '#A855F7', hover: '#9333EA', light: '#C084FC' },
+            obsidian: { 950: '#110E15', 900: '#141118', 850: '#1A1621', 800: '#231D2D', 700: '#2E263B' }
           },
           boxShadow: {
-            'glow': '0 0 32px -6px rgba(168, 85, 247, 0.45)',
-            'nav': '0 10px 30px -10px rgba(0, 0, 0, 0.5)',
+            glow: '0 0 32px -6px rgba(168, 85, 247, 0.45)',
+            nav: '0 10px 30px -10px rgba(0, 0, 0, 0.5)'
           }
         }
       }
@@ -42,429 +28,119 @@
   </script>
   <style>
     .hero-glow {
-      background: radial-gradient(circle at 50% 0%, rgba(168, 85, 247, 0.16) 0%, rgba(20, 17, 24, 0) 65%);
+      background: radial-gradient(circle at 50% 0%, rgba(168, 85, 247, 0.18), rgba(20, 17, 24, 0) 65%);
     }
     html:not(.dark) .hero-glow {
-      background: radial-gradient(circle at 50% 0%, rgba(168, 85, 247, 0.14) 0%, rgba(248, 247, 250, 0) 65%);
-    }
-    .accordion-content {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.28s ease, opacity 0.28s ease;
-      opacity: 0;
-    }
-    .accordion-item.open .accordion-content {
-      max-height: 240px;
-      opacity: 1;
-    }
-    .accordion-item.open .accordion-chevron {
-      transform: rotate(180deg);
+      background: radial-gradient(circle at 50% 0%, rgba(168, 85, 247, 0.14), rgba(248, 247, 250, 0) 65%);
     }
   </style>
 </head>
-<body class="bg-[#F8F7FA] dark:bg-obsidian-900 text-slate-900 dark:text-slate-100 font-sans antialiased selection:bg-accent/30 selection:text-white transition-colors duration-300 overflow-x-hidden">
-
-  <!-- Ambient Top Glow -->
+<body class="bg-[#F8F7FA] dark:bg-obsidian-900 text-slate-900 dark:text-slate-100 font-sans antialiased selection:bg-accent/30">
   <div class="hero-glow pointer-events-none fixed inset-x-0 top-0 h-[520px] -z-10"></div>
 
-  <!-- Floating Pill Navbar -->
   <header class="sticky top-3 z-50 px-3 sm:px-6">
-    <nav class="mx-auto max-w-4xl rounded-full border border-slate-200/80 dark:border-white/10 bg-white/80 dark:bg-obsidian-850/80 backdrop-blur-xl shadow-nav px-3 sm:px-4 py-2 flex items-center justify-between gap-2 transition-colors duration-300">
-      <!-- Brand Logo & Name -->
-      <a href="#home" class="flex items-center gap-2.5 group shrink-0">
-        <div class="w-9 h-9 rounded-full overflow-hidden ring-2 ring-accent/50 group-hover:ring-accent transition shrink-0 bg-obsidian-950 flex items-center justify-center">
-          <svg class="w-5 h-5 text-accent-light" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="3" opacity="0.65" />
-            <path d="M19 32L32 19L45 32L32 45L19 32Z" stroke="#E9D5FF" stroke-width="3" />
-            <circle cx="32" cy="32" r="6" fill="#A855F7" />
-          </svg>
-        </div>
-        <span class="font-bold text-sm sm:text-base tracking-tight leading-none text-slate-900 dark:text-white">
-          GOON NETWORK
-        </span>
+    <nav class="mx-auto flex max-w-5xl items-center justify-between rounded-full border border-slate-200/80 dark:border-white/10 bg-white/85 dark:bg-obsidian-850/85 px-4 py-2.5 backdrop-blur-md shadow-nav">
+      <a href="#top" class="flex items-center gap-2.5 text-sm font-bold tracking-tight">
+        <span class="h-2.5 w-2.5 rounded-full bg-accent shadow-glow"></span>
+        <span>GOON NETWORK</span>
       </a>
-
-      <!-- Desktop Inline Links -->
-      <div class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#home" class="px-3 py-1.5 rounded-full hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-white/5 transition">Home</a>
-        <a href="#servers" class="px-3 py-1.5 rounded-full hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-white/5 transition">Servers</a>
-        <a href="#rules" class="px-3 py-1.5 rounded-full hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-white/5 transition">Rules</a>
-        <a href="#subscriptions" class="px-3 py-1.5 rounded-full hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-white/5 transition">Passes &amp; Promos</a>
-      </div>
-
-      <!-- Right Controls: Theme Toggle, X Link, Join Servers, Hamburger -->
-      <div class="flex items-center gap-1.5 sm:gap-2">
-        <!-- X (Twitter) Link -->
-        <a
-          href="https://x.com/goonnetcg"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="GOON NETWORK on X"
-          title="GOON NETWORK on X"
-          class="w-9 h-9 rounded-full flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-white/10 transition"
-        >
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-          </svg>
-        </a>
-
-        <!-- Theme Toggle Button -->
-        <button
-          id="themeToggle"
-          type="button"
-          aria-label="Toggle theme"
-          class="w-9 h-9 rounded-full flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-white/10 transition cursor-pointer"
-        >
-          <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
-          </svg>
-          <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <!-- Primary Join Button -->
-        <a
-          href="#servers"
-          class="inline-flex items-center gap-1.5 rounded-full bg-accent hover:bg-accent-hover text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2 shadow-glow transition active:scale-[0.98] whitespace-nowrap"
-        >
-          <span>Join Servers</span>
-        </a>
-
-        <!-- Mobile Hamburger Menu Button -->
-        <button
-          id="menuToggle"
-          type="button"
-          aria-label="Open menu"
-          aria-expanded="false"
-          class="md:hidden w-9 h-9 rounded-full flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-200/70 dark:hover:bg-white/10 transition cursor-pointer"
-        >
-          <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-          <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
+      <div class="flex items-center gap-3 text-xs sm:text-sm font-medium">
+        <a href="#gooniverse" class="text-slate-600 dark:text-slate-300 hover:text-accent-light">GOONIVERSE</a>
+        <a href="#goon-city" class="text-slate-600 dark:text-slate-300 hover:text-accent-light">Goon City</a>
+        <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="rounded-full bg-accent px-3.5 py-1.5 text-white hover:bg-accent-hover transition">X Hub</a>
       </div>
     </nav>
-
-    <!-- Mobile Dropdown Drawer -->
-    <div
-      id="mobileMenu"
-      class="hidden md:hidden mx-auto max-w-4xl mt-2 rounded-2xl border border-slate-200/80 dark:border-white/10 bg-white/95 dark:bg-obsidian-850/95 backdrop-blur-xl shadow-nav p-3 space-y-1 transition-all"
-    >
-      <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-white/10 transition">Home</a>
-      <a href="#servers" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-white/10 transition">Servers (GOONIVERSE &amp; Goon City)</a>
-      <a href="#rules" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-white/10 transition">Rules</a>
-      <a href="#subscriptions" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-white/10 transition">Passes &amp; Promos</a>
-      <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-accent hover:bg-slate-100 dark:hover:bg-white/10 transition">X / Twitter (@goonnetcg) &#8599;</a>
-    </div>
   </header>
 
-  <!-- Main Content -->
-  <main id="home" class="px-4 sm:px-6 pt-14 sm:pt-20 pb-20 mx-auto max-w-4xl">
-
-    <!-- Hero Section -->
-    <section class="text-center max-w-2xl mx-auto">
-      <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 mb-4">
-        GOON NETWORK &bull; TWO COMMUNITIES &bull; 18+
-      </p>
-
-      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12] text-slate-900 dark:text-white mb-5">
-        One hub for GOONIVERSE &amp; Goon City
+  <main id="top" class="mx-auto max-w-5xl px-4 pt-12 pb-20 sm:px-6">
+    <section class="text-center">
+      <div class="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3.5 py-1 text-xs font-medium text-accent-light">
+        <span>GitHub Pages Hub</span>
+        <span>•</span>
+        <span>18+ Unified Network</span>
+      </div>
+      <h1 class="mt-5 text-3xl sm:text-5xl font-extrabold tracking-tight">
+        GOON NETWORK
       </h1>
-
-      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
-        Access our main 18+ hangout community (<strong>GOONIVERSE</strong>) and our promotion &amp; seller hub (<strong>Goon City</strong>) from one place — with auto-synced VIP roles on Patreon and permanent manual promo slots.
+      <p class="mx-auto mt-3 max-w-2xl text-sm sm:text-base text-slate-600 dark:text-slate-300">
+        One Patreon backbone for <strong class="text-slate-900 dark:text-white">GOONIVERSE</strong> auto-sync memberships and manual ticket-verified promotions on <strong class="text-slate-900 dark:text-white">Goon City</strong>.
       </p>
-
-      <!-- Dual Server CTA Buttons -->
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-5">
-        <a
-          href="https://discord.gg/Us4wAp9ZRS"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl bg-accent hover:bg-accent-hover text-white font-semibold text-sm sm:text-base px-6 py-3.5 shadow-glow transition active:scale-[0.98]"
-        >
-          <span>Join GOONIVERSE &#8599;</span>
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-white shadow-glow hover:bg-accent-hover transition">
+          Open Patreon
         </a>
+        <a href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-slate-300 dark:border-white/15 bg-white/60 dark:bg-obsidian-850 px-5 py-3 text-sm font-semibold hover:border-accent transition">
+          Goon City Ticket
+        </a>
+      </div>
+    </section>
 
-        <a
-          href="https://discord.gg/goon-city-18-1552374901938065518"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-300 dark:border-white/15 bg-white/70 dark:bg-obsidian-800/80 hover:bg-slate-100 dark:hover:bg-obsidian-700 text-slate-800 dark:text-slate-100 font-semibold text-sm sm:text-base px-6 py-3.5 transition active:scale-[0.98]"
-        >
-          <span>Join Goon City &#8599;</span>
+    <section id="gooniverse" class="mt-14">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-slate-200 dark:border-white/10 pb-3">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent-light">Auto-Sync Patreon</p>
+          <h2 class="text-2xl font-bold">GOONIVERSE (18+)</h2>
+        </div>
+        <a href="https://discord.com/channels/1511254964327026759/1555160229275246693" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-accent-light hover:underline">
+          Open GOONIVERSE Channel →
         </a>
       </div>
 
-      <!-- Verification Disclaimer -->
-      <p class="text-xs text-slate-500 dark:text-slate-400 max-w-md mx-auto leading-relaxed">
-        Main server areas are verification-gated. Patreon auto-sync applies to GOONIVERSE tiers; Goon City permanent promo roles are assigned manually via ticket.
-      </p>
-    </section>
+      <div class="mt-6 grid gap-4 sm:grid-cols-3">
+        <article class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 p-5">
+          <p class="text-xs font-semibold text-slate-400">TIER 1</p>
+          <h3 class="mt-1 text-lg font-bold">Supporter</h3>
+          <p class="mt-2 text-2xl font-extrabold text-accent-light">$2<span class="text-xs font-medium text-slate-400">/mo</span></p>
+          <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Automatic Patreon role sync for core 18+ community access.</p>
+        </article>
 
-    <!-- Featured Banner Card -->
-    <section class="mt-12 sm:mt-16">
-      <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 overflow-hidden shadow-xl">
-        <div class="relative h-48 sm:h-64 w-full bg-gradient-to-br from-[#2E1065] via-[#7E22CE] to-[#A855F7] flex items-center justify-center overflow-hidden">
-          <div class="absolute -top-12 -left-12 w-48 h-48 rounded-full bg-fuchsia-400/30 blur-3xl"></div>
-          <div class="absolute -bottom-16 -right-12 w-56 h-56 rounded-full bg-indigo-400/30 blur-3xl"></div>
+        <article class="rounded-2xl border border-accent/50 bg-white dark:bg-obsidian-850 p-5 shadow-glow">
+          <p class="text-xs font-semibold text-accent-light">TIER 2 • POPULAR</p>
+          <h3 class="mt-1 text-lg font-bold">VIP Member</h3>
+          <p class="mt-2 text-2xl font-extrabold text-accent-light">$7<span class="text-xs font-medium text-slate-400">/mo</span></p>
+          <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Auto-synced VIP perks and priority server privileges.</p>
+        </article>
 
-          <span class="relative z-10 text-3xl sm:text-6xl font-extrabold tracking-[0.14em] text-white/25 select-none">
-            GOON NETWORK
-          </span>
-
-          <!-- Overlapping Circular Emblem (Embedded SVG Logo) -->
-          <div class="absolute -bottom-10 sm:-bottom-12 left-1/2 -translate-x-1/2 z-20">
-            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1 bg-white dark:bg-obsidian-850 shadow-2xl">
-              <div class="w-full h-full rounded-full bg-gradient-to-br from-[#1A1621] via-[#2E1065] to-[#7E22CE] flex items-center justify-center ring-2 ring-accent/60">
-                <svg class="w-12 h-12 sm:w-14 sm:h-14" viewBox="0 0 96 96" fill="none" aria-label="GOON NETWORK Logo">
-                  <circle cx="48" cy="48" r="40" stroke="#C084FC" stroke-width="2.5" stroke-dasharray="6 6" />
-                  <path d="M48 18L74 48L48 78L22 48L48 18Z" stroke="#F3E8FF" stroke-width="3.5" />
-                  <text x="48" y="55" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="800" font-size="24" letter-spacing="1">GN</text>
-                </svg>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="pt-14 sm:pt-16 pb-6 px-6 text-center">
-          <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
-            GOONIVERSE &amp; Goon City
-          </h2>
-          <p class="mt-1 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-            Community hangouts, active VCs, server promotion slots, and verified seller spaces.
-          </p>
-          <div class="mt-3 flex items-center justify-center gap-3 text-xs font-medium">
-            <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-accent hover:underline">
-              <span>Follow @goonnetcg on X &#8599;</span>
-            </a>
-          </div>
-        </div>
+        <article class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 p-5">
+          <p class="text-xs font-semibold text-slate-400">TIER 3</p>
+          <h3 class="mt-1 text-lg font-bold">VIP Plus</h3>
+          <p class="mt-2 text-2xl font-extrabold text-accent-light">$12<span class="text-xs font-medium text-slate-400">/mo</span></p>
+          <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Top-tier auto-sync access with manual exceptions logged in <code class="text-accent-light">#vip-logs</code>.</p>
+        </article>
       </div>
     </section>
 
-    <!-- Both Servers Comparison Section -->
-    <section id="servers" class="mt-16 sm:mt-20">
-      <div class="text-center mb-8">
-        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Ecosystem</p>
-        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Choose your server</h2>
+    <section id="goon-city" class="mt-14">
+      <div class="flex flex-wrap items-end justify-between gap-2 border-b border-slate-200 dark:border-white/10 pb-3">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent-light">Manual Ticket Verification</p>
+          <h2 class="text-2xl font-bold">Goon City Promotions</h2>
+        </div>
+        <a href="https://discord.com/channels/1552374901938065518/1559822465600061494" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-accent-light hover:underline">
+          Submit Proof in Ticket →
+        </a>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <!-- GOONIVERSE Card -->
-        <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 p-6 flex flex-col justify-between hover:border-accent/50 transition">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center rounded-full bg-accent/15 text-accent text-xs font-semibold px-3 py-1">
-                Main Community (18+)
-              </span>
-              <span class="text-xs text-slate-500 dark:text-slate-400">Auto-Sync VIP</span>
-            </div>
-            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">GOONIVERSE</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-              Our flagship adults-only Discord for late-night VCs, general chat, memes, custom stickers, weekly events, and VIP tiers ($2 / $7 / $12).
-            </p>
-          </div>
-          <a
-            href="https://discord.gg/Us4wAp9ZRS"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center justify-center rounded-2xl bg-accent hover:bg-accent-hover text-white font-semibold text-sm px-5 py-3 shadow-glow transition"
-          >
-            Enter GOONIVERSE &#8599;
-          </a>
-        </div>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2">
+        <article class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 p-5">
+          <p class="text-xs font-semibold text-accent-light">ONE-TIME PERMANENT SLOT</p>
+          <h3 class="mt-1 text-lg font-bold">Server Promotion</h3>
+          <p class="mt-2 text-2xl font-extrabold">$10</p>
+          <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Verified manually via ticket and audited in <code class="text-accent-light">#paid-logs</code>.</p>
+        </article>
 
-        <!-- Goon City Card -->
-        <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 p-6 flex flex-col justify-between hover:border-accent/50 transition">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="inline-flex items-center rounded-full bg-fuchsia-500/15 text-fuchsia-400 text-xs font-semibold px-3 py-1">
-                Promo &amp; Seller Hub
-              </span>
-              <span class="text-xs text-slate-500 dark:text-slate-400">Permanent Slots</span>
-            </div>
-            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Goon City</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-              Dedicated promotion and seller ecosystem featuring one-time permanent <strong>Server Promotion</strong> ($10) and <strong>Seller Promotion</strong> ($20) slots via manual ticket verification.
-            </p>
-          </div>
-          <a
-            href="https://discord.gg/goon-city-18-1552374901938065518"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center justify-center rounded-2xl border border-slate-300 dark:border-white/15 bg-slate-100/80 dark:bg-obsidian-800 hover:bg-slate-200/80 dark:hover:bg-obsidian-700 text-slate-900 dark:text-white font-semibold text-sm px-5 py-3 transition"
-          >
-            Enter Goon City &#8599;
-          </a>
-        </div>
+        <article class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 p-5">
+          <p class="text-xs font-semibold text-accent-light">ONE-TIME PERMANENT SLOT</p>
+          <h3 class="mt-1 text-lg font-bold">Seller Promotion</h3>
+          <p class="mt-2 text-2xl font-extrabold">$20</p>
+          <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">Dedicated seller placement after ticket verification; logged in <code class="text-accent-light">#paid-logs</code>.</p>
+        </article>
       </div>
     </section>
-
-    <!-- Rules & Verification Accordion -->
-    <section id="rules" class="mt-16 sm:mt-20">
-      <div class="text-center mb-8">
-        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Before You Join</p>
-        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Rules &amp; Verification</h2>
-      </div>
-
-      <div class="space-y-3 max-w-2xl mx-auto">
-        <div class="accordion-item rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 overflow-hidden">
-          <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left font-semibold text-sm sm:text-base text-slate-900 dark:text-white cursor-pointer">
-            <span>1. Strictly 18+ Across Both Servers</span>
-            <svg class="accordion-chevron w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="m19 9-7 7-7-7" />
-            </svg>
-          </button>
-          <div class="accordion-content px-5">
-            <p class="pb-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Both GOONIVERSE and Goon City are adults-only spaces. Main server channels require completing our verification steps inside Discord.
-            </p>
-          </div>
-        </div>
-
-        <div class="accordion-item rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 overflow-hidden">
-          <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left font-semibold text-sm sm:text-base text-slate-900 dark:text-white cursor-pointer">
-            <span>2. No Scams, Spam, or Harassment</span>
-            <svg class="accordion-chevron w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="m19 9-7 7-7-7" />
-            </svg>
-          </button>
-          <div class="accordion-content px-5">
-            <p class="pb-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Zero tolerance for fake proofs, scams, doxxing, or unsolicited DMs. Promo violations result in permanent removal without refund.
-            </p>
-          </div>
-        </div>
-
-        <div class="accordion-item rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-obsidian-850 overflow-hidden">
-          <button type="button" class="accordion-trigger w-full px-5 py-4 flex items-center justify-between text-left font-semibold text-sm sm:text-base text-slate-900 dark:text-white cursor-pointer">
-            <span>3. VIP Auto-Sync vs. Goon City Manual Roles</span>
-            <svg class="accordion-chevron w-4 h-4 text-slate-400 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="m19 9-7 7-7-7" />
-            </svg>
-          </button>
-          <div class="accordion-content px-5">
-            <p class="pb-4 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              GOONIVERSE monthly tiers sync automatically after linking Discord on Patreon. Goon City permanent Server ($10) &amp; Seller ($20) promotion slots are role-free on Patreon — open a ticket with payment proof for manual role assignment.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Subscriptions & Permanent Promos Card -->
-    <section id="subscriptions" class="mt-16 sm:mt-20">
-      <div class="rounded-3xl border border-accent/30 bg-gradient-to-br from-purple-500/10 via-white dark:via-obsidian-850 to-fuchsia-500/10 p-6 sm:p-10 text-center shadow-lg">
-        <span class="inline-flex items-center gap-1.5 rounded-full bg-accent/15 text-accent text-xs font-semibold px-3 py-1 mb-4">
-          &#10022; GOON NETWORK Patreon
-        </span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mb-3">
-          VIP Memberships &amp; Permanent Promos
-        </h2>
-        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed mb-6">
-          <strong>GOONIVERSE (Monthly):</strong> Supporter ($2), VIP Member ($7), Syndicate ($12) with auto-synced roles.<br />
-          <strong>Goon City (One-Time Permanent):</strong> Server Promotion ($10) &amp; Seller Promotion ($20) — verify via ticket after payment.
-        </p>
-
-        <div class="inline-block rounded-2xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-xs sm:text-sm text-amber-800 dark:text-amber-200 mb-7">
-          <strong>Tip:</strong> Use a web browser on Patreon to avoid extra app-store fees, and link Discord first for GOONIVERSE sync.
-        </div>
-
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
-          <a
-            href="https://www.patreon.com/Gooniversepremium"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl bg-accent hover:bg-accent-hover text-white font-semibold text-sm sm:text-base px-6 py-3.5 shadow-glow transition active:scale-[0.98]"
-          >
-            <span>Open GOON NETWORK Patreon &#8599;</span>
-          </a>
-          <a
-            href="https://discord.gg/goon-city-18-1552374901938065518"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="w-full sm:w-auto inline-flex items-center justify-center rounded-2xl border border-slate-300 dark:border-white/15 bg-white/70 dark:bg-obsidian-800 hover:bg-slate-100 dark:hover:bg-obsidian-700 text-slate-800 dark:text-slate-100 font-semibold text-sm sm:text-base px-6 py-3.5 transition"
-          >
-            Open Promo Ticket in Goon City
-          </a>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- Minimal Footer -->
-  <footer class="border-t border-slate-200 dark:border-white/10 py-8 px-4 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-    <p>&copy; 2026 <strong class="text-slate-700 dark:text-slate-200">GOON NETWORK</strong>. Adults 18+ only.</p>
-    <p class="mt-1">
-      <a href="https://discord.gg/Us4wAp9ZRS" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">GOONIVERSE</a>
-      &bull;
-      <a href="https://discord.gg/goon-city-18-1552374901938065518" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">Goon City</a>
-      &bull;
-      <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">X (@goonnetcg)</a>
-      &bull;
-      <a href="https://www.patreon.com/Gooniversepremium" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">Patreon</a>
-    </p>
+  <footer class="border-t border-slate-200 dark:border-white/10 py-6 text-center text-xs text-slate-500 dark:text-slate-400">
+    GOON NETWORK • <a href="https://x.com/goonnetcg" target="_blank" rel="noopener noreferrer" class="text-accent-light hover:underline">@goonnetcg</a> • Audits: <code class="text-slate-300">#paid-logs</code> &amp; <code class="text-slate-300">#vip-logs</code>
   </footer>
-
-  <!-- Interactive Scripts -->
-  <script>
-    const htmlEl = document.documentElement;
-    const themeToggle = document.getElementById('themeToggle');
-
-    try {
-      const savedTheme = localStorage.getItem('gooniverse-theme');
-      if (savedTheme === 'light') {
-        htmlEl.classList.remove('dark');
-      } else {
-        htmlEl.classList.add('dark');
-      }
-    } catch (e) {}
-
-    themeToggle.addEventListener('click', () => {
-      const isDark = htmlEl.classList.toggle('dark');
-      try {
-        localStorage.setItem('gooniverse-theme', isDark ? 'dark' : 'light');
-      } catch (e) {}
-    });
-
-    const menuToggle = document.getElementById('menuToggle');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const menuIconOpen = document.getElementById('menuIconOpen');
-    const menuIconClose = document.getElementById('menuIconClose');
-
-    function setMenuState(open) {
-      mobileMenu.classList.toggle('hidden', !open);
-      menuIconOpen.classList.toggle('hidden', open);
-      menuIconClose.classList.toggle('hidden', !open);
-      menuToggle.setAttribute('aria-expanded', String(open));
-    }
-
-    menuToggle.addEventListener('click', () => {
-      const isHidden = mobileMenu.classList.contains('hidden');
-      setMenuState(isHidden);
-    });
-
-    document.querySelectorAll('.mobile-link').forEach((link) => {
-      link.addEventListener('click', () => setMenuState(false));
-    });
-
-    document.querySelectorAll('.accordion-trigger').forEach((trigger) => {
-      trigger.addEventListener('click', () => {
-        const item = trigger.closest('.accordion-item');
-        const wasOpen = item.classList.contains('open');
-        document.querySelectorAll('.accordion-item').forEach((el) => el.classList.remove('open'));
-        if (!wasOpen) {
-          item.classList.add('open');
-        }
-      });
-    });
-  </script>
 </body>
 </html>
