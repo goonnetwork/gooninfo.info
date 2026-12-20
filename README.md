@@ -1,1 +1,5 @@
-# GOON-NETWORK-
+- [Patreon](https://www.patreon.com/Gooniversepremium)
+- [GOONIVERSE (18+)](https://discord.gg/Us4wAp9ZRS)
+- [Goon City (18+)](https://discord.gg/VhZTz4NyC3)
+- [Twitter / X](https://x.com/goonnetcg)
+- 
